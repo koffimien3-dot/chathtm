@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<title>HTML MASTER</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="brand-icon">&lt;/&gt;</span><div><b>HTML MASTER</b><small>Apprends en construisant</small></div></div>
+  <div class="level" id="level">Niveau 1</div>
+</header>
+<main>
+<section class="hero">
+  <span class="eyebrow">TON AVENTURE WEB COMMENCE ICI</span>
+  <h1>Apprends le HTML<br><em>pas à pas.</em></h1>
+  <p>Des petites leçons, de la pratique et des défis pour créer tes premières pages web.</p>
+  <div class="progress-wrap"><div class="progress-label"><span>Ta progression</span><b id="progressText">0%</b></div><div class="progress"><i id="progressBar"></i></div></div>
+</section>
+
+<nav class="tabs">
+  <button class="tab active" data-tab="learn">📚 Cours</button>
+  <button class="tab" data-tab="code">💻 Atelier</button>
+  <button class="tab" data-tab="quiz">🎯 Quiz</button>
+</nav>
+
+<section id="learn" class="panel active">
+  <div class="section-heading"><div><span class="eyebrow">PARCOURS D'APPRENTISSAGE</span><h2>Les leçons</h2></div><span class="count" id="lessonCount">0/8</span></div>
+  <div id="lessonList" class="lesson-list"></div>
+  <article id="lessonDetail" class="lesson-detail hidden"></article>
+</section>
+
+<section id="code" class="panel">
+  <div class="section-heading"><div><span class="eyebrow">APPRENDS EN PRATIQUANT</span><h2>Atelier HTML</h2></div><span class="live-dot">EN DIRECT</span></div>
+  <p class="muted">Modifie le code puis appuie sur « Voir le résultat ».</p>
+  <div class="editor-head"><span>index.html</span><button id="resetCode" class="tiny-btn">Réinitialiser</button></div>
+  <textarea id="codeEditor" spellcheck="false" autocapitalize="off">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;Ma première page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Bonjour le monde !&lt;/h1&gt;
+  &lt;p&gt;Je suis en train d'apprendre le HTML.&lt;/p&gt;
+  &lt;button&gt;Clique-moi&lt;/button&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea>
+  <button id="runCode" class="primary-btn">▶ Voir le résultat</button>
+  <div class="preview-title">APERÇU DE TA PAGE</div>
+  <iframe id="preview" title="Aperçu du code" sandbox="allow-scripts"></iframe>
+  <div class="tip">💡 <b>Astuce :</b> essaie de changer le texte entre <code>&lt;h1&gt;</code> et <code>&lt;/h1&gt;</code>.</div>
+</section>
+
+<section id="quiz" class="panel">
+  <div class="section-heading"><div><span class="eyebrow">VÉRIFIE TES CONNAISSANCES</span><h2>Quiz HTML</h2></div><span class="count">5 questions</span></div>
+  <div id="quizBox"></div>
+</section>
+</main>
+<footer><span class="brand-icon">&lt;/&gt;</span> HTML MASTER <small>Apprendre • Pratiquer • Progresser</small></footer>
+<script src="app.js"></script>
+</body>
+</html>
